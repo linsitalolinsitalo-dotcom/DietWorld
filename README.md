@@ -1,11 +1,27 @@
-<div align="center">
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+# DietWorld PRO 🥗
 
-  <h1>Built with AI Studio</h2>
+Ferramenta web profissional para nutricionistas para gestão de planos alimentares, pacientes, avaliações físicas e agenda.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Tecnologias
+- **Frontend**: React 19, TypeScript, Tailwind CSS
+- **Backend/DB**: Firebase Auth & Realtime Database
+- **Gráficos**: Recharts
+- **Relatórios**: jsPDF, html2canvas
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Setup do Ambiente
+1. Clone o repositório.
+2. Crie um arquivo `.env` baseado no `.env.example`.
+3. Preencha as chaves do seu projeto Firebase.
+4. Execute `npm install` e `npm run dev`.
 
-</div>
+## Estrutura do Banco de Dados (RTDB)
+O projeto utiliza uma estrutura plana para garantir performance em índices:
+- `/pacientes/$uid`: Cadastros de pacientes por nutricionista.
+- `/planos`: Planos alimentares (indexados por `idProfissional`).
+- `/avaliacoes`: Avaliações antropométricas.
+- `/agendamentos`: Consultas marcadas.
+- `/alimentos`: Base nutricional global (TACO).
+
+## Segurança
+As regras do Firebase garantem que cada profissional acesse apenas seus próprios dados (`auth.uid === data.idProfissional`).

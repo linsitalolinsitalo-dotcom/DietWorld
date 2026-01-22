@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DietWorld PRO</title>
+    
+    <!-- Fontes Premium -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              display: ['Poppins', 'sans-serif'],
+            },
+            colors: {
+              brand: {
+                primary: 'var(--dw-primary)',
+                secondary: 'var(--dw-secondary)',
+                accent: 'var(--dw-accent)',
+                bg: 'var(--dw-bg)',
+                surface: 'var(--dw-surface)',
+                text: 'var(--dw-text-primary)',
+                muted: 'var(--dw-text-secondary)',
+                border: 'var(--dw-border)',
+              }
+            },
+            borderRadius: {
+              'dw': '16px',
+            }
+          }
+        }
+      }
+    </script>
+    
+    <style>
+      :root {
+        --dw-primary: #2563eb;
+        --dw-secondary: #4b5563;
+        --dw-accent: #10b981;
+        --dw-bg: #f8fafc;
+        --dw-surface: #ffffff;
+        --dw-text-primary: #1e293b;
+        --dw-text-secondary: #64748b;
+        --dw-border: #e2e8f0;
+      }
+
+      body {
+        background-color: var(--dw-bg);
+        color: var(--dw-text-primary);
+        font-family: 'Inter', sans-serif;
+        transition: background-color 0.3s ease, color 0.3s ease;
+      }
+
+      .glass-card {
+        background: var(--dw-surface);
+        border: 1px solid var(--dw-border);
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+      }
+
+      .premium-shadow {
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.02);
+      }
+      
+      .btn-primary {
+        background-color: var(--dw-primary);
+        color: white;
+        transition: all 0.2s ease;
+      }
+      
+      .btn-primary:hover {
+        filter: brightness(1.1);
+        transform: translateY(-1px);
+        box-shadow: 0 4px 12px var(--dw-primary) 40;
+      }
+
+      /* Custom scrollbar para Dark Mode */
+      .dark ::-webkit-scrollbar { width: 8px; }
+      .dark ::-webkit-scrollbar-track { background: #1e293b; }
+      .dark ::-webkit-scrollbar-thumb { background: #334155; border-radius: 10px; }
+      .dark ::-webkit-scrollbar-thumb:hover { background: #475569; }
+    </style>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "firebase/": "https://aistudiocdn.com/firebase@^12.6.0/",
+    "recharts": "https://aistudiocdn.com/recharts@^3.4.1",
+    "jspdf": "https://aistudiocdn.com/jspdf@^3.0.3",
+    "html2canvas": "https://aistudiocdn.com/html2canvas@^1.4.1"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
